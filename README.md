@@ -47,7 +47,7 @@ The system follows an **event-driven architecture**, where:
 * Each client reconstructs the canvas locally for consistency
 
 This approach reduces bandwidth usage and improves scalability.
-![image](login.png)
+![image](Login.png)
 
 ---
 
