@@ -33,7 +33,7 @@ Key design goals include:
 
 * 👥 **Multi-user collaboration** with synchronized drawing
 * 📄 **Multi-page canvas support** with isolated page states
-* ↩️ **Undo / Redo functionality** using structured state tracking
+* ↩️ **Undo / Redo functionality**  using structured state tracking
 * 🧹 **Canvas clearing** propagated to all connected clients
 
 ---
